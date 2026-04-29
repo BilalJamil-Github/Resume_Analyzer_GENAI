@@ -1,0 +1,31 @@
+// const interviewReportSchema = z.object({
+//   matchScore: z.number(),
+//   technicalQuestions: z.array(
+//     z.object({
+//       question: z.string(),
+//       intention: z.string(),
+//       answer: z.string(),
+//     }),
+//   ),
+//   behavioralQuestions: z.array(
+//     z.object({
+//       question: z.string(),
+//       intention: z.string(),
+//       answer: z.string(),
+//     }),
+//   ),
+//   skillGaps: z.array(
+//     z.object({
+//       skill: z.string(),
+//       severity: z.enum(["low", "medium", "high"]),
+//     }),
+//   ),
+//   preparationPlan: z.array(
+//     z.object({
+//       day: z.number(),
+//       focus: z.string(),
+//       tasks: z.array(z.string()),
+//     }),
+//   ),
+//   title: z.string(),
+// });

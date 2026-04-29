@@ -1,0 +1,36 @@
+.button {
+  border: none;
+  outline: none;
+  padding-inline: 1.5rem;
+  padding-block: 0.75rem;
+  border-radius: 1rem;
+  cursor: pointer;
+
+  transition: all 0.3s ease-in-out;
+
+  &.primary-button {
+    background-color: rgb(205, 82, 82);
+    color: white;
+  }
+
+  &:active {
+    transform: scale(1.03);
+  }
+}
+
+.nav_button {
+  list-style: none;
+}
+
+.nav_button a {
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #1c2348;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.nav_button a:hover {
+  background-color: #4f46e5;
+}

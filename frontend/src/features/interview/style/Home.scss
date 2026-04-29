@@ -1,0 +1,229 @@
+/* ================= PAGE ================= */
+
+.home {
+  min-height: 100vh;
+  width: 100%;
+  background: #f8fafc;
+  color: #111827;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+#navbar {
+  width: 100%;
+  height: 64px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-container {
+  width: 95%;
+  max-width: 1200px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* NAV LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #374151;
+  font-size: 14px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  background: #f3f4f6;
+}
+
+/* CTA BUTTON */
+
+.nav_button a {
+  background: #111827;
+  color: white;
+}
+
+.nav_button a:hover {
+  background: #000;
+}
+
+/* ================= HEADING ================= */
+
+.heading {
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+.heading h1 {
+  font-size: 34px;
+  font-weight: 600;
+}
+
+.heading p {
+  margin-top: 8px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+#focus {
+  color: #2563eb;
+}
+
+/* ================= MAIN CARD ================= */
+
+.home-wrapper {
+  width: 100%;
+  max-width: 900px;
+
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+
+  border: 4px solid #e5e7eb;
+
+  margin-bottom: 80px;
+}
+
+/* ================= GRID ================= */
+
+.interview-input-group {
+  width: 100%;
+  border: 2px solid #e5e7eb;
+}
+
+#button_holder {
+  display: flex;
+  gap: 20px;
+}
+
+.left {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.left-left,
+.left-right {
+  flex: 1;
+  min-width: 300px;
+
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* ================= INPUT GROUP ================= */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* ================= TEXTAREA ================= */
+
+textarea {
+  width: 100%;
+  min-height: 180px;
+
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+
+  padding: 12px;
+  font-size: 14px;
+
+  resize: none;
+  transition: 0.2s;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* ================= FILE INPUT ================= */
+
+#resume {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: white;
+}
+
+/* ================= BUTTON ================= */
+
+.button.red {
+  margin-top: 20px;
+
+  background: #2563eb;
+  color: white;
+
+  border: none;
+  padding: 12px;
+
+  border-radius: 6px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.button.red:hover {
+  background: #1d4ed8;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .heading h1 {
+    font-size: 26px;
+  }
+
+  .left {
+    flex-direction: column;
+  }
+
+  .home-wrapper {
+    padding: 20px;
+  }
+}
